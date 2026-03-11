@@ -1,0 +1,14 @@
+.env
+slack_dashboard_data.json
+slack_data.json
+*.json
+*.pyc
+*.pyo
+*.venv/
+venv/
+.venv/
+node_modules/
+frontend/dist/
+dist/
+.env
+**/.env
